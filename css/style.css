@@ -1,3 +1,104 @@
-main {
-    min-height: calc(100vh - 160px);
-  }
+:root {
+    --fondo: #eee5ff;
+    --violeta: #4b0082;
+    --violeta-claro: #7f00ff;
+}
+
+ .space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.space-mono-bold {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.space-mono-regular-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.space-mono-bold-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
+
+body {
+    background-color: var(--fondo);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+.card {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 1);
+    transition: all 0.5s ease;
+
+    .card-img-top {
+        width: 100%;
+        height: 20vh;
+        object-fit: cover;
+    }
+
+    .card-body {
+        background-color: #f8f0ff;
+        padding: 15px;
+   }
+
+    .card-title {
+      font-family: 'Space mono', monospace;
+        font-size: 18px;
+        font-weight: bold;
+        color: var(--violeta);
+    }
+
+    .card-text {
+        font-size: 14px;
+        color: #333;
+    }
+}
+
+
+.text-center {
+    color: #4b0082;
+    font-family: 'Space mono', monospace;
+
+    .form-control {
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-control:hover{
+    border-color: var(--violeta);
+    box-shadow: 0 0 10px rgba(75, 0, 130, 0.5);
+}
+}
+
+.btn-primary {
+    background-color: var(--violeta-claro);
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    transition: all 0.5s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--violeta);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+}
